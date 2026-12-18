@@ -1,0 +1,13 @@
+{
+ "thresholds": {
+  "C0": 0.94,
+  "C1": 0.94,
+  "C2": 0.92,
+  "C3": 0.89,
+  "C4": 0.73
+ },
+ "official_false_alarms_C0": 18,
+ "official_false_alarms_with_rul_8_20": 18,
+ "official_neg_share_rul_8_20": 0.1536231884057971,
+ "holdout_neg_share_rul_8_20_weighted": 0.06544861500037656
+}

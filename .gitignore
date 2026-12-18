@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.env
+.venv/
+*.log
+train_FD*.txt
+test_FD*.txt
+RUL_FD*.txt
+*.pkl
+*.joblib
+pgdata/

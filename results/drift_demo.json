@@ -1,0 +1,14 @@
+{
+ "demo_current_test": {
+  "share_drifted": 0.11940298507462686,
+  "dataset_drift": false,
+  "n_ref": 5000,
+  "n_cur": 1000
+ },
+ "demo_shifted": {
+  "share_drifted": 0.23880597014925373,
+  "dataset_drift": false,
+  "n_ref": 5000,
+  "n_cur": 1000
+ }
+}

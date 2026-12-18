@@ -1,0 +1,7 @@
+FROM python:3.11-slim
+WORKDIR /app
+COPY requirements-data.txt .
+RUN pip install --no-cache-dir -r requirements-data.txt
+COPY feature_store ./feature_store
+COPY streaming ./streaming
+CMD ["python", "-m", "streaming.consumer"]

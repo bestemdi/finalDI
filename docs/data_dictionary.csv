@@ -1,0 +1,22 @@
+﻿column_in_file,name,description_en,unit,status_FD001
+s1,T2,Total temperature at fan inlet,°R,constant (dropped)
+s2,T24,Total temperature at LPC outlet,°R,used
+s3,T30,Total temperature at HPC outlet,°R,used
+s4,T50,Total temperature at LPT outlet,°R,used
+s5,P2,Pressure at fan inlet,psia,constant (dropped)
+s6,P15,Total pressure in bypass-duct,psia,used
+s7,P30,Total pressure at HPC outlet,psia,used
+s8,Nf,Physical fan speed,rpm,used
+s9,Nc,Physical core speed,rpm,used
+s10,epr,Engine pressure ratio (P50/P2),--,constant (dropped)
+s11,Ps30,Static pressure at HPC outlet,psia,used
+s12,phi,Ratio of fuel flow to Ps30,pps/psi,used
+s13,NRf,Corrected fan speed,rpm,used
+s14,NRc,Corrected core speed,rpm,used
+s15,BPR,Bypass ratio,--,used
+s16,farB,Burner fuel-air ratio,--,constant (dropped)
+s17,htBleed,Bleed enthalpy,--,used
+s18,Nf_dmd,Demanded fan speed,rpm,constant (dropped)
+s19,PCNfR_dmd,Demanded corrected fan speed,rpm,constant (dropped)
+s20,W31,HPT coolant bleed,lbm/s,used
+s21,W32,LPT coolant bleed,lbm/s,used

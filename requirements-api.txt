@@ -1,0 +1,16 @@
+-r requirements.txt
+fastapi>=0.110
+uvicorn>=0.29
+prometheus-client>=0.20
+httpx>=0.27
+pytest>=8
+pydantic
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+requests
+httpx
+pytest
+pytest-cov

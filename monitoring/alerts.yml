@@ -1,0 +1,11 @@
+groups:
+  - name: pm
+    rules:
+      - alert: SlowInference
+        expr: histogram_quantile(0.95, rate(predict_latency_seconds_bucket[5m])) > 0.05
+        for: 5m
+        annotations: {summary: "p95 времени инференса выше 50 мс"}
+      - alert: FeatureDrift
+        expr: feature_drift_share >= 0.5
+        for: 10m
+        annotations: {summary: "Дрейф у половины и более признаков"}

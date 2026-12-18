@@ -1,0 +1,12 @@
+pandas
+numpy
+psycopg2-binary
+redis
+confluent-kafka
+requests
+beautifulsoup4
+pytest
+pytest-cov
+fakeredis
+httpx
+fastapi
